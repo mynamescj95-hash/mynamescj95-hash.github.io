@@ -231,6 +231,14 @@ img { max-width: 100%; display: block; }
 .tl-item ul { margin:12px 0 0; padding-left:18px; color:#444; }
 .tl-item ul li { margin-bottom:7px; font-size:.96rem; }
 .tl-item ul li::marker { color: var(--red); }
+/* promotion ladder */
+.tl-roles { position:relative; margin:12px 0 4px; padding-left:18px; border-left:2px dashed var(--line); }
+.tl-role { position:relative; display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 16px; padding:5px 0; }
+.tl-role::before { content:''; position:absolute; left:-24px; top:11px; width:10px; height:10px; border-radius:50%; background:var(--paper-2); border:2px solid var(--muted-2); }
+.tl-role.current::before { background:var(--red); border-color:var(--red); }
+.tl-role .r-title { font-family:var(--ff-head); font-weight:600; font-size:.98rem; color:#222; }
+.tl-role:not(.current) .r-title { color:#555; font-weight:500; }
+.tl-role .r-when { font-size:.85rem; color:var(--muted); white-space:nowrap; }
 
 /* ---------- Portfolio ---------- */
 .tabs { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:36px; }
