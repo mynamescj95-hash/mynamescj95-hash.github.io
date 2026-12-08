@@ -232,13 +232,18 @@ img { max-width: 100%; display: block; }
 .tl-item ul li { margin-bottom:7px; font-size:.96rem; }
 .tl-item ul li::marker { color: var(--red); }
 /* promotion ladder */
-.tl-roles { position:relative; margin:12px 0 4px; padding-left:18px; border-left:2px dashed var(--line); }
-.tl-role { position:relative; display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 16px; padding:5px 0; }
-.tl-role::before { content:''; position:absolute; left:-24px; top:11px; width:10px; height:10px; border-radius:50%; background:var(--paper-2); border:2px solid var(--muted-2); }
-.tl-role.current::before { background:var(--red); border-color:var(--red); }
-.tl-role .r-title { font-family:var(--ff-head); font-weight:600; font-size:.98rem; color:#222; }
+.promo-count { display:inline-block; vertical-align:middle; margin-left:10px; padding:3px 10px; border-radius:999px; background:var(--red); color:#fff; font-family:var(--ff-head); font-size:.7rem; font-weight:600; letter-spacing:.06em; text-transform:uppercase; position:relative; top:-2px; }
+.tl-roles { position:relative; margin:16px 0 8px; display:flex; flex-direction:column; gap:22px; max-width:640px; }
+.tl-role { position:relative; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 16px; padding:11px 16px; background:var(--paper); border:1px solid var(--line); border-left:4px solid var(--muted-2); border-radius:8px; }
+.tl-role + .tl-role::before { content:'↑'; position:absolute; left:22px; top:-22px; height:22px; line-height:22px; font-size:.95rem; font-weight:700; color:var(--red); }
+.tl-role.current { border-left-color:var(--red); background:#fff; box-shadow:0 4px 14px rgba(0,0,0,.06); }
+.tl-role .r-title { font-family:var(--ff-head); font-weight:600; font-size:.98rem; color:#222; display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
 .tl-role:not(.current) .r-title { color:#555; font-weight:500; }
+.tl-role .r-tag { font-size:.62rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--red-dark); background:rgba(168,124,52,.14); padding:2px 7px; border-radius:4px; }
 .tl-role .r-when { font-size:.85rem; color:var(--muted); white-space:nowrap; }
+.tl-roles.simple { gap:0; max-width:none; }
+.tl-roles.simple .tl-role { background:none; border:0; border-radius:0; padding:6px 0; box-shadow:none; }
+.tl-roles.simple .tl-role + .tl-role::before { content:none; }
 
 /* ---------- Portfolio ---------- */
 .tabs { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:36px; }
